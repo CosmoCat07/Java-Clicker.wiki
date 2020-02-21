@@ -1,0 +1,2 @@
+==Welcome to the Java-Clicker wiki!==
+This is my first real java project. I am a teen from Pittsburgh, PA who enjoys coding in my spare time. I am into cats, reading, and annoying my brother. To see more of my projects, visit [https://repl.it/@CosmoCat07 My Repl Account]
